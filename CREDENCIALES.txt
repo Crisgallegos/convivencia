@@ -1,0 +1,25 @@
+CREDENCIALES DE PRUEBA PARA EL SISTEMA SICE
+===========================================
+
+Para crear un usuario de prueba, necesitas registrarte en el sistema.
+
+OPCIÓN 1: Crear usuario desde el código (temporal para desarrollo)
+-------------------------------------------------------------------
+Puedes usar la consola de Supabase para crear un usuario:
+1. Ve a: https://retwobjhmteqqxcmkazg.supabase.co
+2. Authentication > Users > Add user
+3. Email: admin@colegio.cl
+4. Password: Admin123!
+5. User Metadata:
+   {
+     "full_name": "Inspector Juan Pérez",
+     "role": "Administrador"
+   }
+
+OPCIÓN 2: Modificar temporalmente el componente Login
+------------------------------------------------------
+Si quieres habilitar el registro desde la aplicación, necesitarías
+agregar un formulario de registro o crear usuarios desde la consola de Supabase.
+
+Nota: El sistema ya tiene configurado el trigger automático que crea
+el perfil en la tabla 'profiles' cuando se registra un usuario nuevo.
